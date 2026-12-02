@@ -49,7 +49,7 @@ option = {
     type: 'value'
   },
   grid3D: {
-    boxWidth: 10640,
+    boxWidth: 10840,
     boxDepth: 80,
     light: {
       main: {
